@@ -57,6 +57,8 @@ class allroom:
 
     def __init__(self, filename, b):
         self.roomlist.clear()
+        self.id = 0
+        name_to_id = {}
         f = open(filename, 'r')
         temp = b.bacakata(f)
         while temp != "Ruangan" and temp != "":
@@ -68,7 +70,9 @@ class allroom:
             end = b.strtojam(b.bacakata(f))
             temp = b.strtohari(b.bacakata(f))
             vday = day_bool(temp)
-            x = room(id, r_id, start, end, vday)
+            if r_id not in name_to_id:
+                name_to_id[r_id] = len(name_to_id)
+            x = room(name_to_id[r_id], r_id, start, end, vday)
             self.roomlist.append(x)
             temp = b.bacakata(f)
             self.id += 1
