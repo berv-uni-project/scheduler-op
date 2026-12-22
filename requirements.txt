@@ -1,10 +1,10 @@
-dj-database-url==3.1.2
-dj-static==0.0.6
-Django==6.1.4
+fastapi==0.168.3
 gunicorn==27.0.1
+httpx==0.29.0
 hypothesis==6.177.1
-psycopg2==2.9.13
-six==1.17.0
-virtualenv==21.18.1
-whitenoise==6.12.0
+pytest==9.2.0
+python-multipart==0.0.37
 setuptools==84.2.1
+six==1.17.0
+uvicorn==0.58.0
+virtualenv==21.18.1
