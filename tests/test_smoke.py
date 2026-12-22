@@ -59,12 +59,12 @@ def test_requirements_have_no_django_or_database_packages():
     assert not name.startswith("django"), name
 
 
-def test_ci_matrix_lists_python_313_and_314():
+def test_ci_matrix_lists_python_314_and_315():
   text = (ROOT / ".github" / "workflows" / "ci.yml").read_text(encoding="utf-8")
   match = re.search(r"python-version:\s*\[([^\]]*)\]", text)
   assert match, "python-version matrix not found"
   versions = {v.strip().strip("'\"") for v in match.group(1).split(",")}
-  assert {"3.13", "3.14"} <= versions
+  assert {"3.14", "3.15"} <= versions
   assert "pytest" in text
 
 
