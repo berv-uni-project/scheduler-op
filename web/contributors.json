@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Amir",
+    "nim": 13514017,
+    "image": "assets/amir-135.jpg"
+  },
+  {
+    "name": "Jeremia Jason Lasiman",
+    "nim": 13514021,
+    "image": "assets/jeje-135.jpg"
+  },
+  {
+    "name": "Bervianto Leo Pratama",
+    "nim": 13514047,
+    "image": "assets/bervi-135.jpg",
+    "facebook": "https://facebook.com/bervianto.leo",
+    "github": "https://github.com/berviantoleo",
+    "linkedin": "https://www.linkedin.com/in/bervianto-leo-pratama"
+  },
+  {
+    "name": "Richard Wellianto",
+    "nim": 13514051,
+    "image": "assets/richard-135.jpg"
+  },
+  {
+    "name": "M. Az-zahid Adhitya S.",
+    "nim": 13514095,
+    "image": "assets/zahid-135.jpg"
+  }
+]

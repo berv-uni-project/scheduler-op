@@ -1,0 +1,2516 @@
+{
+  "Testcase.txt|genetic_algorithm|1": {
+    "conflicts": 0,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 2,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 3,
+        "end_hour": 12,
+        "room": "7603",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2150",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2170",
+        "day": 1,
+        "end_hour": 11,
+        "room": "7610",
+        "start_hour": 9
+      },
+      {
+        "course": "IF3110",
+        "day": 1,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 4,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3170",
+        "day": 3,
+        "end_hour": 8,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3111",
+        "day": 2,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "invalid_courses": [],
+    "rooms": [
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7602",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          3,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7603",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 12,
+        "name": "7610",
+        "start_hour": 9
+      },
+      {
+        "days": [
+          2,
+          4
+        ],
+        "end_hour": 14,
+        "name": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "seed": 1
+  },
+  "Testcase.txt|genetic_algorithm|2": {
+    "conflicts": 0,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 4,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 4,
+        "end_hour": 12,
+        "room": "Labdas2",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2150",
+        "day": 1,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2170",
+        "day": 2,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3110",
+        "day": 1,
+        "end_hour": 8,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7610",
+        "start_hour": 9
+      },
+      {
+        "course": "IF3170",
+        "day": 3,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3111",
+        "day": 4,
+        "end_hour": 10,
+        "room": "7610",
+        "start_hour": 9
+      }
+    ],
+    "invalid_courses": [],
+    "rooms": [
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7602",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          3,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7603",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 12,
+        "name": "7610",
+        "start_hour": 9
+      },
+      {
+        "days": [
+          2,
+          4
+        ],
+        "end_hour": 14,
+        "name": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "seed": 2
+  },
+  "Testcase.txt|hill_climbing|1": {
+    "conflicts": 2,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 1,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 3,
+        "end_hour": 12,
+        "room": "7603",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2150",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2170",
+        "day": 3,
+        "end_hour": 9,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3110",
+        "day": 1,
+        "end_hour": 8,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 4,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3170",
+        "day": 4,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3111",
+        "day": 2,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "invalid_courses": [],
+    "rooms": [
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7602",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          3,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7603",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 12,
+        "name": "7610",
+        "start_hour": 9
+      },
+      {
+        "days": [
+          2,
+          4
+        ],
+        "end_hour": 14,
+        "name": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "seed": 1
+  },
+  "Testcase.txt|hill_climbing|2": {
+    "conflicts": 1,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 1,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 3,
+        "end_hour": 12,
+        "room": "7602",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2150",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2170",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3110",
+        "day": 2,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 4,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      },
+      {
+        "course": "IF3170",
+        "day": 3,
+        "end_hour": 8,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3111",
+        "day": 2,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "invalid_courses": [],
+    "rooms": [
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7602",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          3,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7603",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 12,
+        "name": "7610",
+        "start_hour": 9
+      },
+      {
+        "days": [
+          2,
+          4
+        ],
+        "end_hour": 14,
+        "name": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "seed": 2
+  },
+  "Testcase.txt|simulated_annealing|1": {
+    "conflicts": 2,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 1,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 3,
+        "end_hour": 12,
+        "room": "7603",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2150",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2170",
+        "day": 3,
+        "end_hour": 9,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3110",
+        "day": 1,
+        "end_hour": 8,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 4,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3170",
+        "day": 4,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3111",
+        "day": 2,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "invalid_courses": [],
+    "rooms": [
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7602",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          3,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7603",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 12,
+        "name": "7610",
+        "start_hour": 9
+      },
+      {
+        "days": [
+          2,
+          4
+        ],
+        "end_hour": 14,
+        "name": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "seed": 1
+  },
+  "Testcase.txt|simulated_annealing|2": {
+    "conflicts": 1,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 1,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 3,
+        "end_hour": 12,
+        "room": "7602",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2150",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2170",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3110",
+        "day": 2,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 4,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      },
+      {
+        "course": "IF3170",
+        "day": 3,
+        "end_hour": 8,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3111",
+        "day": 2,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "invalid_courses": [],
+    "rooms": [
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7602",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          3,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7603",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 12,
+        "name": "7610",
+        "start_hour": 9
+      },
+      {
+        "days": [
+          2,
+          4
+        ],
+        "end_hour": 14,
+        "name": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "seed": 2
+  },
+  "Testcase1.txt|genetic_algorithm|1": {
+    "conflicts": 0,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 4,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 3,
+        "end_hour": 12,
+        "room": "7603",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2150",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7610",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2170",
+        "day": 2,
+        "end_hour": 11,
+        "room": "7610",
+        "start_hour": 9
+      },
+      {
+        "course": "IF3110",
+        "day": 3,
+        "end_hour": 8,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 4,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      },
+      {
+        "course": "IF3170",
+        "day": 1,
+        "end_hour": 8,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3111",
+        "day": 2,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "invalid_courses": [],
+    "rooms": [
+      {
+        "days": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7602",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          3,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7603",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 12,
+        "name": "7610",
+        "start_hour": 9
+      },
+      {
+        "days": [
+          2,
+          4
+        ],
+        "end_hour": 14,
+        "name": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "seed": 1
+  },
+  "Testcase1.txt|genetic_algorithm|2": {
+    "conflicts": 0,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 4,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 3,
+        "end_hour": 12,
+        "room": "7603",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2150",
+        "day": 1,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2170",
+        "day": 4,
+        "end_hour": 11,
+        "room": "7610",
+        "start_hour": 9
+      },
+      {
+        "course": "IF3110",
+        "day": 3,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 3,
+        "end_hour": 8,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3170",
+        "day": 1,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3111",
+        "day": 2,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "invalid_courses": [],
+    "rooms": [
+      {
+        "days": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7602",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          3,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7603",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 12,
+        "name": "7610",
+        "start_hour": 9
+      },
+      {
+        "days": [
+          2,
+          4
+        ],
+        "end_hour": 14,
+        "name": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "seed": 2
+  },
+  "Testcase1.txt|hill_climbing|1": {
+    "conflicts": 3,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 4,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 3,
+        "end_hour": 12,
+        "room": "7602",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2150",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2170",
+        "day": 3,
+        "end_hour": 9,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3110",
+        "day": 1,
+        "end_hour": 8,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 4,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3170",
+        "day": 3,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3111",
+        "day": 2,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "invalid_courses": [],
+    "rooms": [
+      {
+        "days": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7602",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          3,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7603",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 12,
+        "name": "7610",
+        "start_hour": 9
+      },
+      {
+        "days": [
+          2,
+          4
+        ],
+        "end_hour": 14,
+        "name": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "seed": 1
+  },
+  "Testcase1.txt|hill_climbing|2": {
+    "conflicts": 3,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 1,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 3,
+        "end_hour": 12,
+        "room": "7602",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2150",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2170",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3110",
+        "day": 4,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 3,
+        "end_hour": 8,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3170",
+        "day": 3,
+        "end_hour": 8,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3111",
+        "day": 2,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "invalid_courses": [],
+    "rooms": [
+      {
+        "days": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7602",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          3,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7603",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 12,
+        "name": "7610",
+        "start_hour": 9
+      },
+      {
+        "days": [
+          2,
+          4
+        ],
+        "end_hour": 14,
+        "name": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "seed": 2
+  },
+  "Testcase1.txt|simulated_annealing|1": {
+    "conflicts": 3,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 4,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 3,
+        "end_hour": 12,
+        "room": "7602",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2150",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2170",
+        "day": 3,
+        "end_hour": 9,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3110",
+        "day": 1,
+        "end_hour": 8,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 4,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3170",
+        "day": 3,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3111",
+        "day": 2,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "invalid_courses": [],
+    "rooms": [
+      {
+        "days": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7602",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          3,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7603",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 12,
+        "name": "7610",
+        "start_hour": 9
+      },
+      {
+        "days": [
+          2,
+          4
+        ],
+        "end_hour": 14,
+        "name": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "seed": 1
+  },
+  "Testcase1.txt|simulated_annealing|2": {
+    "conflicts": 3,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 1,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 3,
+        "end_hour": 12,
+        "room": "7602",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2150",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2170",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3110",
+        "day": 4,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 3,
+        "end_hour": 8,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3170",
+        "day": 3,
+        "end_hour": 8,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3111",
+        "day": 2,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "invalid_courses": [],
+    "rooms": [
+      {
+        "days": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7602",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          3,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7603",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 12,
+        "name": "7610",
+        "start_hour": 9
+      },
+      {
+        "days": [
+          2,
+          4
+        ],
+        "end_hour": 14,
+        "name": "Labdas2",
+        "start_hour": 10
+      }
+    ],
+    "seed": 2
+  },
+  "Testcase2.txt|genetic_algorithm|1": {
+    "conflicts": 1,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 4,
+        "end_hour": 12,
+        "room": "Multimedia",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2150",
+        "day": 5,
+        "end_hour": 10,
+        "room": "Multimedia",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2170",
+        "day": 4,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3110",
+        "day": 1,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 5,
+        "end_hour": 8,
+        "room": "7604",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3170",
+        "day": 4,
+        "end_hour": 8,
+        "room": "Multimedia",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3111",
+        "day": 2,
+        "end_hour": 8,
+        "room": "7604",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2121",
+        "day": 2,
+        "end_hour": 10,
+        "room": "7604",
+        "start_hour": 8
+      },
+      {
+        "course": "IF3151",
+        "day": 4,
+        "end_hour": 11,
+        "room": "7602",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2130",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7603",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2150",
+        "day": 5,
+        "end_hour": 10,
+        "room": "7604",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2110",
+        "day": 5,
+        "end_hour": 10,
+        "room": "7610",
+        "start_hour": 9
+      }
+    ],
+    "invalid_courses": [
+      "IF3150",
+      "IF3150",
+      "IF3170",
+      "IF2110"
+    ],
+    "rooms": [
+      {
+        "days": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7602",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          3,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7603",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 12,
+        "name": "7610",
+        "start_hour": 9
+      },
+      {
+        "days": [
+          2,
+          4
+        ],
+        "end_hour": 14,
+        "name": "Labdas2",
+        "start_hour": 10
+      },
+      {
+        "days": [
+          2,
+          5
+        ],
+        "end_hour": 13,
+        "name": "7604",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "Multimedia",
+        "start_hour": 7
+      }
+    ],
+    "seed": 1
+  },
+  "Testcase2.txt|genetic_algorithm|2": {
+    "conflicts": 0,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 2,
+        "end_hour": 10,
+        "room": "7604",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 4,
+        "end_hour": 12,
+        "room": "Multimedia",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2150",
+        "day": 1,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2170",
+        "day": 4,
+        "end_hour": 11,
+        "room": "7610",
+        "start_hour": 9
+      },
+      {
+        "course": "IF3110",
+        "day": 3,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 4,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      },
+      {
+        "course": "IF3170",
+        "day": 4,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3111",
+        "day": 1,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2121",
+        "day": 2,
+        "end_hour": 11,
+        "room": "7610",
+        "start_hour": 9
+      },
+      {
+        "course": "IF3151",
+        "day": 5,
+        "end_hour": 11,
+        "room": "7603",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2130",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7603",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2150",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2110",
+        "day": 5,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      }
+    ],
+    "invalid_courses": [
+      "IF3150",
+      "IF3150",
+      "IF3170",
+      "IF2110"
+    ],
+    "rooms": [
+      {
+        "days": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7602",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          3,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7603",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 12,
+        "name": "7610",
+        "start_hour": 9
+      },
+      {
+        "days": [
+          2,
+          4
+        ],
+        "end_hour": 14,
+        "name": "Labdas2",
+        "start_hour": 10
+      },
+      {
+        "days": [
+          2,
+          5
+        ],
+        "end_hour": 13,
+        "name": "7604",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "Multimedia",
+        "start_hour": 7
+      }
+    ],
+    "seed": 2
+  },
+  "Testcase2.txt|hill_climbing|1": {
+    "conflicts": 3,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 1,
+        "end_hour": 10,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 4,
+        "end_hour": 12,
+        "room": "Labdas2",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2150",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2170",
+        "day": 2,
+        "end_hour": 9,
+        "room": "7604",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3110",
+        "day": 4,
+        "end_hour": 8,
+        "room": "Multimedia",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 4,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3170",
+        "day": 3,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3111",
+        "day": 2,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2121",
+        "day": 4,
+        "end_hour": 10,
+        "room": "Multimedia",
+        "start_hour": 8
+      },
+      {
+        "course": "IF3151",
+        "day": 2,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2130",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7603",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2150",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7610",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2110",
+        "day": 5,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      }
+    ],
+    "invalid_courses": [
+      "IF3150",
+      "IF3150",
+      "IF3170",
+      "IF2110"
+    ],
+    "rooms": [
+      {
+        "days": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7602",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          3,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7603",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 12,
+        "name": "7610",
+        "start_hour": 9
+      },
+      {
+        "days": [
+          2,
+          4
+        ],
+        "end_hour": 14,
+        "name": "Labdas2",
+        "start_hour": 10
+      },
+      {
+        "days": [
+          2,
+          5
+        ],
+        "end_hour": 13,
+        "name": "7604",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "Multimedia",
+        "start_hour": 7
+      }
+    ],
+    "seed": 1
+  },
+  "Testcase2.txt|hill_climbing|2": {
+    "conflicts": 7,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 1,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 3,
+        "end_hour": 12,
+        "room": "7602",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2150",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7603",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2170",
+        "day": 2,
+        "end_hour": 11,
+        "room": "7610",
+        "start_hour": 9
+      },
+      {
+        "course": "IF3110",
+        "day": 4,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 4,
+        "end_hour": 8,
+        "room": "Multimedia",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3170",
+        "day": 4,
+        "end_hour": 8,
+        "room": "Multimedia",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3111",
+        "day": 4,
+        "end_hour": 8,
+        "room": "Multimedia",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2121",
+        "day": 2,
+        "end_hour": 10,
+        "room": "7604",
+        "start_hour": 8
+      },
+      {
+        "course": "IF3151",
+        "day": 2,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2130",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2150",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7610",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2110",
+        "day": 5,
+        "end_hour": 10,
+        "room": "7610",
+        "start_hour": 9
+      }
+    ],
+    "invalid_courses": [
+      "IF3150",
+      "IF3150",
+      "IF3170",
+      "IF2110"
+    ],
+    "rooms": [
+      {
+        "days": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7602",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          3,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7603",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 12,
+        "name": "7610",
+        "start_hour": 9
+      },
+      {
+        "days": [
+          2,
+          4
+        ],
+        "end_hour": 14,
+        "name": "Labdas2",
+        "start_hour": 10
+      },
+      {
+        "days": [
+          2,
+          5
+        ],
+        "end_hour": 13,
+        "name": "7604",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "Multimedia",
+        "start_hour": 7
+      }
+    ],
+    "seed": 2
+  },
+  "Testcase2.txt|simulated_annealing|1": {
+    "conflicts": 3,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 1,
+        "end_hour": 10,
+        "room": "7603",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 4,
+        "end_hour": 12,
+        "room": "Labdas2",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2150",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2170",
+        "day": 2,
+        "end_hour": 9,
+        "room": "7604",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3110",
+        "day": 4,
+        "end_hour": 8,
+        "room": "Multimedia",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 4,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3170",
+        "day": 3,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3111",
+        "day": 2,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2121",
+        "day": 4,
+        "end_hour": 10,
+        "room": "Multimedia",
+        "start_hour": 8
+      },
+      {
+        "course": "IF3151",
+        "day": 2,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2130",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7603",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2150",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7610",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2110",
+        "day": 5,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      }
+    ],
+    "invalid_courses": [
+      "IF3150",
+      "IF3150",
+      "IF3170",
+      "IF2110"
+    ],
+    "rooms": [
+      {
+        "days": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7602",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          3,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7603",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 12,
+        "name": "7610",
+        "start_hour": 9
+      },
+      {
+        "days": [
+          2,
+          4
+        ],
+        "end_hour": 14,
+        "name": "Labdas2",
+        "start_hour": 10
+      },
+      {
+        "days": [
+          2,
+          5
+        ],
+        "end_hour": 13,
+        "name": "7604",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "Multimedia",
+        "start_hour": 7
+      }
+    ],
+    "seed": 1
+  },
+  "Testcase2.txt|simulated_annealing|2": {
+    "conflicts": 7,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 1,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 3,
+        "end_hour": 12,
+        "room": "7602",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2150",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7603",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2170",
+        "day": 2,
+        "end_hour": 11,
+        "room": "7610",
+        "start_hour": 9
+      },
+      {
+        "course": "IF3110",
+        "day": 4,
+        "end_hour": 8,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 4,
+        "end_hour": 8,
+        "room": "Multimedia",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3170",
+        "day": 4,
+        "end_hour": 8,
+        "room": "Multimedia",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3111",
+        "day": 4,
+        "end_hour": 8,
+        "room": "Multimedia",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2121",
+        "day": 2,
+        "end_hour": 10,
+        "room": "7604",
+        "start_hour": 8
+      },
+      {
+        "course": "IF3151",
+        "day": 2,
+        "end_hour": 11,
+        "room": "Labdas2",
+        "start_hour": 10
+      },
+      {
+        "course": "IF2130",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7602",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2150",
+        "day": 3,
+        "end_hour": 10,
+        "room": "7610",
+        "start_hour": 9
+      },
+      {
+        "course": "IF2110",
+        "day": 5,
+        "end_hour": 10,
+        "room": "7610",
+        "start_hour": 9
+      }
+    ],
+    "invalid_courses": [
+      "IF3150",
+      "IF3150",
+      "IF3170",
+      "IF2110"
+    ],
+    "rooms": [
+      {
+        "days": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7602",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          3,
+          5
+        ],
+        "end_hour": 14,
+        "name": "7603",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "end_hour": 12,
+        "name": "7610",
+        "start_hour": 9
+      },
+      {
+        "days": [
+          2,
+          4
+        ],
+        "end_hour": 14,
+        "name": "Labdas2",
+        "start_hour": 10
+      },
+      {
+        "days": [
+          2,
+          5
+        ],
+        "end_hour": 13,
+        "name": "7604",
+        "start_hour": 7
+      },
+      {
+        "days": [
+          4,
+          5
+        ],
+        "end_hour": 14,
+        "name": "Multimedia",
+        "start_hour": 7
+      }
+    ],
+    "seed": 2
+  },
+  "Testcase3.txt|genetic_algorithm|1": {
+    "conflicts": 9,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      }
+    ],
+    "invalid_courses": [],
+    "rooms": [
+      {
+        "days": [
+          1,
+          2
+        ],
+        "end_hour": 11,
+        "name": "7602",
+        "start_hour": 7
+      }
+    ],
+    "seed": 1
+  },
+  "Testcase3.txt|genetic_algorithm|2": {
+    "conflicts": 9,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      }
+    ],
+    "invalid_courses": [],
+    "rooms": [
+      {
+        "days": [
+          1,
+          2
+        ],
+        "end_hour": 11,
+        "name": "7602",
+        "start_hour": 7
+      }
+    ],
+    "seed": 2
+  },
+  "Testcase3.txt|hill_climbing|1": {
+    "conflicts": 9,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      }
+    ],
+    "invalid_courses": [],
+    "rooms": [
+      {
+        "days": [
+          1,
+          2
+        ],
+        "end_hour": 11,
+        "name": "7602",
+        "start_hour": 7
+      }
+    ],
+    "seed": 1
+  },
+  "Testcase3.txt|hill_climbing|2": {
+    "conflicts": 9,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      }
+    ],
+    "invalid_courses": [],
+    "rooms": [
+      {
+        "days": [
+          1,
+          2
+        ],
+        "end_hour": 11,
+        "name": "7602",
+        "start_hour": 7
+      }
+    ],
+    "seed": 2
+  },
+  "Testcase3.txt|simulated_annealing|1": {
+    "conflicts": 9,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      }
+    ],
+    "invalid_courses": [],
+    "rooms": [
+      {
+        "days": [
+          1,
+          2
+        ],
+        "end_hour": 11,
+        "name": "7602",
+        "start_hour": 7
+      }
+    ],
+    "seed": 1
+  },
+  "Testcase3.txt|simulated_annealing|2": {
+    "conflicts": 9,
+    "entries": [
+      {
+        "course": "IF2110",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF2130",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      },
+      {
+        "course": "IF3130",
+        "day": 1,
+        "end_hour": 9,
+        "room": "7602",
+        "start_hour": 7
+      }
+    ],
+    "invalid_courses": [],
+    "rooms": [
+      {
+        "days": [
+          1,
+          2
+        ],
+        "end_hour": 11,
+        "name": "7602",
+        "start_hour": 7
+      }
+    ],
+    "seed": 2
+  }
+}

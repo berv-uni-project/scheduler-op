@@ -1,17 +1,33 @@
 {
   "name": "scheduler-op",
-  "scripts": {
-  },
+  "stack": "container",
   "env": {
+    "JOB_DIR": {
+      "description": "Directory for Job files",
+      "value": "/tmp/scheduler-op-jobs"
+    },
+    "RETENTION_HOURS": {
+      "description": "Hours to keep finished Jobs",
+      "value": "24"
+    },
+    "MAX_CONCURRENT_JOBS": {
+      "description": "Jobs that may run at the same time",
+      "value": "2"
+    },
+    "MAX_UNFINISHED_JOBS": {
+      "description": "Pending plus running Jobs allowed before returning 429",
+      "value": "20"
+    },
+    "CORS_ORIGINS": {
+      "description": "Comma-separated allowed origins; empty means same-origin only",
+      "value": "",
+      "required": false
+    }
   },
   "formation": {
-  },
-  "addons": [
-
-  ],
-  "buildpacks": [
-    {
-      "url": "heroku/python src/manage.py runserver"
+    "web": {
+      "quantity": 1
     }
-  ]
+  },
+  "addons": []
 }

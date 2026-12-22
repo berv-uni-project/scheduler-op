@@ -1,13 +1,18 @@
-FROM python:3.15.2-alpine
-ENV PYTHONUNBUFFERED 1
+FROM python:3.13-slim
+ENV PYTHONUNBUFFERED=1 \
+  PYTHONDONTWRITEBYTECODE=1 \
+  PORT=8000 \
+  JOB_DIR=/data/jobs
 WORKDIR /app
-RUN apk add --no-cache \
-    gcc \
-    python3-dev \
-    musl-dev \
-    postgresql-dev
 COPY requirements.txt ./requirements.txt
-RUN pip install -r requirements.txt
-COPY . .
-RUN chmod +x startup.sh
+RUN pip install --no-cache-dir -r requirements.txt
+COPY scheduler_api ./scheduler_api
+COPY web ./web
+COPY startup.sh ./startup.sh
+RUN chmod +x startup.sh \
+  && useradd --create-home --uid 1000 app \
+  && mkdir -p "$JOB_DIR" \
+  && chown -R app:app "$JOB_DIR"
+USER app
+EXPOSE 8000
 ENTRYPOINT [ "./startup.sh" ]

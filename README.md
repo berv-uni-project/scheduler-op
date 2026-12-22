@@ -3,53 +3,96 @@
 [![Codacy Badge](https://api.codacy.com/project/badge/Grade/384d23564c1d46e9b6d55999e0c91608)](https://app.codacy.com/app/berviantoleo/scheduler-op?utm_source=github.com&utm_medium=referral&utm_content=berv-uni-project/scheduler-op&utm_campaign=Badge_Grade_Settings)
 [![FOSSA Status](https://app.fossa.io/api/projects/git%2Bgithub.com%2Fberv-uni-project%2Fscheduler-op.svg?type=shield)](https://app.fossa.io/projects/git%2Bgithub.com%2Fberv-uni-project%2Fscheduler-op?ref=badge_shield)
 
-This is scheduler or timetabling that implements 3 algorithm. This web app using simple interface.
+Scheduler OP builds class timetables from a test case file with three algorithms:
 
 1. Hill Climbing
-
 2. Simulated Annealing
-
 3. Genetic Algorithm
+
+It is a FastAPI JSON API plus a static JavaScript frontend. Scheduling runs as a background job and the page polls for the result without reloading.
 
 ## Build Status
 
-| Docker | Django - Test |
-|:------:|:-------------:|
-| ![Django CI](https://github.com/berv-uni-project/scheduler-op/workflows/Django%20CI/badge.svg) | ![Docker](https://github.com/berv-uni-project/scheduler-op/workflows/Docker/badge.svg) |
-
-
+| Docker | CI |
+|:------:|:--:|
+| ![Docker](https://github.com/berv-uni-project/scheduler-op/workflows/Docker/badge.svg) | ![CI](https://github.com/berv-uni-project/scheduler-op/workflows/CI/badge.svg) |
 
 ## Program Demo
 
 Link : https://scheduler-op.herokuapp.com/
 
-This app have deployed to heroku. If have some issue, please send me an issue. :)
+If you have an issue, please open one. :)
+
+## Usage
+
+1. Open the app and paste the `http` or `https` URL of a test case file (see `docs/Testcase*.txt` for the format). The file must be at most 1 MiB and the download must finish within 10 seconds. URLs that resolve to private or loopback addresses are refused.
+2. If you have no URL, upload a `.txt` file instead (max 1 MiB).
+3. Choose an algorithm and submit. The page shows the job status and then the timetable, the conflict count and any invalid courses.
+4. The address bar holds a shareable link (`#/jobs/<id>`). Jobs and files are deleted after the retention period.
+
+## Development
+
+Requires Python 3.13 or newer and Node.js (for the frontend tests).
+
+```bash
+pip install -r requirements.txt
+uvicorn scheduler_api.main:app --reload   # http://localhost:8000
+pytest                                    # API tests
+cd web && npm install && npm test         # frontend tests
+```
+
+## Configuration
+
+All settings are environment variables. Invalid values fall back to the default.
+
+| Variable | Default | Description |
+|---|---|---|
+| `PORT` | `8000` | Listening port. |
+| `JOB_DIR` | `<system temp dir>/scheduler-op-jobs` | Directory for job files (no database). |
+| `RETENTION_HOURS` | `24` | Hours before a job and its file are deleted. |
+| `MAX_CONCURRENT_JOBS` | `2` | Jobs running at the same time. |
+| `MAX_UNFINISHED_JOBS` | `20` | Pending plus running jobs allowed before new jobs get HTTP 429. |
+| `CORS_ORIGINS` | empty | Comma-separated allowed origins. Empty means same-origin only. |
+
+Run a single Uvicorn worker, because the job limits are enforced in-process.
+
+## API
+
+Access is anonymous. The generated schema is at `/openapi.json` and the interactive docs at `/docs`.
+
+| Method and path | Description |
+|---|---|
+| `GET /api/health` | Returns 200 `{"status":"ok"}` when ready. |
+| `POST /api/jobs` | Form fields: `url` or `file` (exactly one), and `algorithm` (`hill_climbing` (default), `simulated_annealing`, `genetic_algorithm`). Returns 202 `{"id": "<uuid>"}`. Errors: 413 (upload too large), 422 (invalid input), 429 (too many unfinished jobs). |
+| `GET /api/jobs/{job_id}` | Returns `id`, `status` (`pending`, `running`, `succeeded`, `failed`), `algorithm`, `created_at`, and `result` or `error`. 404 if unknown or expired. |
+
+```bash
+curl -F url=https://example.com/Testcase.txt -F algorithm=genetic_algorithm http://localhost:8000/api/jobs
+curl http://localhost:8000/api/jobs/<id>
+```
 
 ## Deploy
 
 ### Docker
 
-* Create file `.env`
-
-```env
-SECRET_KEY=your_secret_key
-DATABASE_URL=your_db_url
-DEBUG_MODE=False
+```bash
+docker compose up -d --build
 ```
 
-* Config `docker-compose.yml`
+Set any variable from the table above in your shell or in a `.env` file next to `docker-compose.yml`. Job files are kept in the `jobs` volume mounted at `/data/jobs`.
 
-* Run: `docker-compose build && docker-compose up -d`
+To run the image directly:
+
+```bash
+docker build -t scheduler-op .
+docker run -p 8000:8000 -e PORT=8000 scheduler-op
+```
+
+Heroku builds the same image through `heroku.yml` and reads `PORT`.
 
 ## Dependency
 
-Look at [Requirements.txt](./requirements.txt).
-
-* Django 2.1
-* Python 3 or above
-* dj-database-url 0.5.0
-* dj-static 0.0.6
-* psycopg2 2.7.6
+Python packages are pinned in [requirements.txt](./requirements.txt). The main ones are FastAPI, Uvicorn, httpx and python-multipart. Frontend test tooling is in `web/package.json`.
 
 ## Developer
 
